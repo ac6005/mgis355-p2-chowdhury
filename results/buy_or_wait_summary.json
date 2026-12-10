@@ -1,0 +1,8 @@
+{
+ "decisions": 1819,
+ "random_pick_sat": 0.246,
+ "model_pick_sat": 0.224,
+ "median_gap": 0.028,
+ "injured_decisions": 393,
+ "injured_auc": 0.755
+}

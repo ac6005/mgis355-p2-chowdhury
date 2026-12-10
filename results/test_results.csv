@@ -1,0 +1,8 @@
+model,auc,false_alarms,missed,cost,bought_and_he_sat_per100,skipped_for_nothing_per100
+Always buy,0.5,0,2786,11144,24.9,0.0
+Always skip,0.5,8395,0,8395,0.0,75.1
+Still-out rule (skip if he is out now),0.662,1142,1506,7166,13.5,10.2
+Baseline: his miss rate so far,0.683,2938,1106,7362,9.9,26.3
+Combined rule,0.615,4662,600,7062,5.4,41.7
+Logistic regression,0.723,2886,934,6622,8.4,25.8
+Gradient boosting,0.733,2592,957,6420,8.6,23.2

@@ -1,0 +1,13 @@
+games,model,cost,bought_and_he_sat_per100,skipped_for_nothing_per100
+star healthy two weeks out,Always buy,6024,17.2,0.0
+star healthy two weeks out,Always skip,7253,0.0,82.8
+star healthy two weeks out,Still-out rule (skip if he is out now),6024,17.2,0.0
+star healthy two weeks out,Baseline: his miss rate so far,5815,10.1,26.0
+star healthy two weeks out,Combined rule,5920,6.9,40.2
+star healthy two weeks out,Gradient boosting,5265,10.7,17.4
+star already out two weeks out,Always buy,5120,52.8,0.0
+star already out two weeks out,Always skip,1142,0.0,47.2
+star already out two weeks out,Still-out rule (skip if he is out now),1142,0.0,47.2
+star already out two weeks out,Baseline: his miss rate so far,1547,9.2,27.2
+star already out two weeks out,Combined rule,1142,0.0,47.2
+star already out two weeks out,Gradient boosting,1155,0.9,44.1
