@@ -1,0 +1,5 @@
+streamlit>=1.51   # width="stretch" on st.dataframe
+pandas>=2.2.2     # first pandas release built for numpy 2
+numpy>=2.0        # model.joblib was saved with numpy 2 (it refers to numpy._core)
+scikit-learn==1.9.1   # must match the version model.joblib was saved with
+joblib>=1.4       # what scikit-learn 1.9.1 itself requires
