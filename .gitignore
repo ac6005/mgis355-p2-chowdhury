@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# raw NBA.com downloads contain player names; they are not committed
+raw/
+player_gamelogs.csv
+star_awards.csv
+_to_delete/
+.DS_Store
