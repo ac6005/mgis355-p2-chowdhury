@@ -6,8 +6,9 @@ The app has two tabs: **Check a game coming up** (pick a team and one of its rea
 out every input from NBA.com data, so the fan types nothing) and **Past games: how it did**
 (real games from three seasons the model never saw, with its prediction next to what happened, and its overall record).
 
-- **App:** https://________.streamlit.app *(add after deploying)*
-- **Video:** ________ *(add after uploading)*
+- **App:** https://starwatch-ayman-chowdhury.streamlit.app
+- **Video:** uploaded to MyCourses with the submission
+- **Repository:** https://github.com/ac6005/mgis355-p2-chowdhury
 - MGIS 355 Business Intelligence, Project 2 — Ayman Chowdhury, RIT
 
 **About the "game coming up" tab:** it uses a snapshot of this season's NBA.com data, downloaded December 10, 2026,
